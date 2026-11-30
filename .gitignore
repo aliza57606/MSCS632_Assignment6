@@ -1,0 +1,6 @@
+*.class
+results.csv
+errors.csv
+.DS_Store
+~$*
+.vscode/
